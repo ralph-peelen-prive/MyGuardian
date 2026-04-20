@@ -1,0 +1,10 @@
+Language: Cpp
+BasedOnStyle: Google
+QualifierAlignment: Left
+ColumnLimit: 0
+BreakBeforeBraces: Allman
+DerivePointerAlignment: false
+PointerAlignment: Left
+SpacesBeforeTrailingComments: 1
+LambdaBodyIndentation: OuterScope
+AllowShortFunctionsOnASingleLine: None

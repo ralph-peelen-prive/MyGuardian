@@ -1,0 +1,19 @@
+# ninja log v5
+117	161	1770549139724052800	src/CMakeFiles/GuardianCore.dir/GuardianCore.cpp.o	87f0d34a9b7dc0b0
+116	810	1770549140373169200	src/CMakeFiles/GuardianCore.dir/GuardianStateManager.cpp.o	2f17c00f42dbf3e4
+814	1053	1770549140618821900	src/libGuardianCore.so	8d7d825b0e2afd47
+37	7686	1770548918888228700	_deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o	bc15fab14d480d21
+10529	10627	1770548921842380500	lib/libgmock_main.a	685aef476c43eaae
+41	2559	1770548913761788600	_deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o	7e9d130e68ab948
+35	5136	1770548916346071600	_deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o	b3a9d322118c7d5b
+118	5706	1770549145243671200	tests/CMakeFiles/GuardianCoreTests.dir/testGuardianStateManager.cpp.o	c4bdf648e71438bb
+29	5769	1770548916972242300	_deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o	6c8eaff8b9138f74
+7701	9674	1770548920888469400	lib/libgtest.a	e21429778cf18d0f
+9677	9768	1770548920984199700	lib/libgtest_main.a	30ececf4ed42069a
+9676	10528	1770548921744197200	lib/libgmock.a	aed9b9110c6e7301
+5709	7274	1770549146836275800	tests/GuardianCoreTests	170d095bdde4819
+155	191	1770549220721245300	src/CMakeFiles/GuardianCore.dir/GuardianCore.cpp.o	1dc9a6cf4175e4f8
+153	788	1770549221319734900	src/CMakeFiles/GuardianCore.dir/GuardianStateManager.cpp.o	73ededc0c9c4acba
+791	1001	1770549221535197400	src/libGuardianCore.so	79788c4b662dde9b
+156	5304	1770549225835081900	tests/CMakeFiles/GuardianCoreTests.dir/testGuardianStateManager.cpp.o	1e2ac2b798672979
+5308	6848	1770549227378700000	tests/GuardianCoreTests	3e83c33709b1d326

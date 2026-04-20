@@ -1,0 +1,45 @@
+{
+  "name": "Guarian Core C++ Dev",
+  "build": {
+    "dockerfile": "../Dockerfile"
+  },
+  "customizations": {
+        "vscode": {
+            "settings": {
+                // "cmake.configureArgs": [
+                //     "-DCMAKE_TOOLCHAIN_FILE=/opt/android-ndk/build/cmake/android.toolchain.cmake",
+                //     "-DANDROID_ABI=arm64-v8a",
+                //     "-DANDROID_PLATFORM=android-21"
+                // ]
+            },
+            "extensions": [
+              "ms-vscode.cpptools", 
+              "ms-vscode.cmake-tools",
+              "matepek.vscode-catch2-test-adapter"
+            ]
+        }
+    },
+    "remoteEnv": {
+        "ANDROID_NDK_HOME": "/opt/android-ndk"
+    },
+  // Voeg dit toe om je lokale bestanden te koppelen aan de container map
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind",
+  "workspaceFolder": "/workspace",
+  "extensions": [
+    "ms-vscode.cpptools",
+    "ms-vscode.cmake-tools",
+    "matepek.vscode-catch2-test-adapter"    
+  ],
+  "testMate.cpp.test.advancedExecutables": [
+    {
+        "pattern": "build/tests/GuardianCoreTests",
+        "cwd": "${workspaceFolder}/build/tests",
+        "env": {
+            "LD_LIBRARY_PATH": "${workspaceFolder}/build/src"
+        }
+    }
+  ],
+  "testMate.cpp.discovery.testFilter": {
+      "include": ["**/*Test*", "**/*test*"]
+  }
+}

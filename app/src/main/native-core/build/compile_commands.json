@@ -1,0 +1,37 @@
+[
+{
+  "directory": "/workspace/build",
+  "command": "/usr/bin/g++ -DGuardianCore_EXPORTS -I/workspace/src/. -g -fPIC -std=gnu++20 -o src/CMakeFiles/GuardianCore.dir/GuardianStateManager.cpp.o -c /workspace/src/GuardianStateManager.cpp",
+  "file": "/workspace/src/GuardianStateManager.cpp"
+},
+{
+  "directory": "/workspace/build",
+  "command": "/usr/bin/g++ -DGuardianCore_EXPORTS -I/workspace/src/. -g -fPIC -std=gnu++20 -o src/CMakeFiles/GuardianCore.dir/GuardianCore.cpp.o -c /workspace/src/GuardianCore.cpp",
+  "file": "/workspace/src/GuardianCore.cpp"
+},
+{
+  "directory": "/workspace/build",
+  "command": "/usr/bin/g++ -I/workspace/src/. -isystem /workspace/build/_deps/googletest-src/googletest/include -isystem /workspace/build/_deps/googletest-src/googletest -g -std=gnu++20 -o tests/CMakeFiles/GuardianCoreTests.dir/testGuardianStateManager.cpp.o -c /workspace/tests/testGuardianStateManager.cpp",
+  "file": "/workspace/tests/testGuardianStateManager.cpp"
+},
+{
+  "directory": "/workspace/build",
+  "command": "/usr/bin/g++ -I/workspace/build/_deps/googletest-src/googlemock/include -I/workspace/build/_deps/googletest-src/googlemock -isystem /workspace/build/_deps/googletest-src/googletest/include -isystem /workspace/build/_deps/googletest-src/googletest -g -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -std=c++20 -o _deps/googletest-build/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o -c /workspace/build/_deps/googletest-src/googlemock/src/gmock-all.cc",
+  "file": "/workspace/build/_deps/googletest-src/googlemock/src/gmock-all.cc"
+},
+{
+  "directory": "/workspace/build",
+  "command": "/usr/bin/g++ -isystem /workspace/build/_deps/googletest-src/googlemock/include -isystem /workspace/build/_deps/googletest-src/googlemock -isystem /workspace/build/_deps/googletest-src/googletest/include -isystem /workspace/build/_deps/googletest-src/googletest -g -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -std=c++20 -o _deps/googletest-build/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o -c /workspace/build/_deps/googletest-src/googlemock/src/gmock_main.cc",
+  "file": "/workspace/build/_deps/googletest-src/googlemock/src/gmock_main.cc"
+},
+{
+  "directory": "/workspace/build",
+  "command": "/usr/bin/g++ -I/workspace/build/_deps/googletest-src/googletest/include -I/workspace/build/_deps/googletest-src/googletest -g -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -std=c++20 -o _deps/googletest-build/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o -c /workspace/build/_deps/googletest-src/googletest/src/gtest-all.cc",
+  "file": "/workspace/build/_deps/googletest-src/googletest/src/gtest-all.cc"
+},
+{
+  "directory": "/workspace/build",
+  "command": "/usr/bin/g++ -isystem /workspace/build/_deps/googletest-src/googletest/include -isystem /workspace/build/_deps/googletest-src/googletest -g -Wall -Wshadow -Wundef -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -std=c++20 -o _deps/googletest-build/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o -c /workspace/build/_deps/googletest-src/googletest/src/gtest_main.cc",
+  "file": "/workspace/build/_deps/googletest-src/googletest/src/gtest_main.cc"
+}
+]
